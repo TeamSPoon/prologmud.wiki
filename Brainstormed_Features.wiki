@@ -1,0 +1,74 @@
+* Load CircleMUD obj/mob/zone files
+
+* Allow PDDL files to be uploaded and used by the system (so a STRIPS Planner or any can be used)
+
+* Allow Map space to involve 2D planes -  Obliviously not as rich as preposition attributes that are normally used to implement the same things.  But sometimes a chessboard and 2D grids are useful.
+
+* Create @dig map builder command and verb @}blessings
+
+* Commands listings and status: [[Console commands]]
+
+
+{{{
+#!prolog
+
+
+Room building
+(The comments ';' are only when debug output is turned on)
+ 
+[dmiles@Area1002 mud]$ assert (isa DouglasMilesOffice RoomInAConstruction)
+T
+
+[dmiles@Area1002 mud]$ teleport DouglasMilesOffice
+you are now in DouglasMilesOffice
+
+[dmiles@DouglasMilesOffice mud]$ look
+Nothing apparent about douglas miles office '#$DouglasMilesOffice'
+(!)
+
+[dmiles@DouglasMilesOffice mud]$  new Thing as Tool Hammer.
+; Asserted
+; (thereExists (?X)
+;      (and 
+;         (isa ?X Hammer)
+;         (isa ?X Tool)
+;         (located ?X TwistyPassage45SKFn)))
+; Warning
+; (genls Hammer Tool) is previously entailed
+;  Your new default object is 'ToolHammer53455345SKFn'
+ 
+> set ColorProperty  Blue
+; Asserted 
+; (hasAttribute ToolHammer53455345SKFn ColorProperty)
+; (attribute ToolHammer53455345SKFn Blue)
+ 
+> look
+You are in a maze of Twisty passages with exits leading in all directions.
+Someone or something has discarded a Blue Hammer here.
+ 
+> take hammer
+; Retracted
+;  (located  ToolHammer53455345SKFn TwistyPassage45SKFn)
+; Asserted
+;  (located  ToolHammer53455345SKFn Player8)
+
+Persisted Data Model
+At any time we can serialize the  'MOOState' context (Microtheory).
+This is meant to be a solid context comprising of instances and sets.  The other ontologies about understanding and using these can stored as well as hypothetical rooms and objects.  They in could be called 'Exemplars' for example the Unicorn Pegasus is a mythological creature and could live cut off in in the 'Giant Room Of Mythological Creatures' and looks and save like an instance of Unicorn.  But Pegasus' room may not be part of the relevant KB and therefore not effecting to the rest of the system.  But how would we persist information that does not fit into a 4D space?    For example these two rules: 
+ 
+(implies 
+    (and 
+        (isa ?PERSON Human) 
+        (acquaintedWith ?OTHER ?PERSON))
+    (acquaintances ?PERSON ?OTHER SimpleContactAcquaintance)) 
+ 
+(implies
+    (spouse ?X ?Y) 
+    (friends ?X ?Y))
+ 
+Each rule is kept in an instance of an Assertion.  Physical Regions of the MOO may be effected by any 'Set' of instances from the Assertion Class.  Assertions can be divided into Microtheories that can be believed by agents (or Mobs).  The MOO reserves no special entity for enforcement of rules unless an agent has been assigned specifically to a room to do so.  Most cases agents in the room are picking from there own private array of Assertions which is separate from  an entity using the room's set.   
+ 
+
+
+}}}
+

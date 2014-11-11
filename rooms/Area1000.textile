@@ -1,0 +1,16 @@
+````
+!text
+explorer(player1)>
+tick tock
+% Updating GIT version stamps in the background.
+HERE: 3-Main Engineering <-> 22-Computer terminals cover all the walls, and a large table built into the floor sits in the middle of the room
+A corridor is North.
+A corridor is North.
+2-crystal <-> 24-Dilithium crystals are used to power warp cores of starships. This particular crystal is glowing brightly, and gives off a blue-ish tinge
+2-crystal <-> 24-Dilithium crystals are used to power warp cores of starships. This particular crystal is glowing brightly, and gives off a blue-ish tinge
+2-crystal <-> 24-Dilithium crystals are used to power warp cores of starships. This particular crystal is glowing brightly, and gives off a blue-ish tinge
+2-Ensign <-> 20-They clean things, do jobs the higher ups won't even consider doing, and get yelled at all the time
+2-Geordi <-> 14-He's blind, so he wears a special VISOR that lets him see things
+2-Player <-> 16-Player is the only Player on the Enterprise, and the only in all of Starfleet
+Agent=explorer(player1) Ht=_G352 LOC=Area1000 Charge=_G308 Dam=_G309 Success=yes Score=_G311 Inventory=['ArtifactCol1000-Phaser776']
+````
