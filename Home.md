@@ -10,5 +10,4 @@ After doing the Nani-World tutorial at the AMZI-Prolog website students are exci
 * http://www.amzi.com/articles/prolog_fun.htm
 * http://www.amzi.com/AdventureInProlog/a1start.php
 
-![AdoptedFromKnowRob]
-(http://www.prologmoo.com/downloads/screenshots/KnowRobOnto.png)
+![AdoptedFromKnowRob](http://www.prologmoo.com/downloads/screenshots/KnowRobOnto.png)
