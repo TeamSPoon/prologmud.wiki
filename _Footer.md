@@ -7,4 +7,5 @@
 * SPARQL http://mud.prologmoo.com:3020/
 * MUD HTTP http://mud.prologmoo.com:3020/mud/
 * MESSAGE BOARD THREAD - http://www.intfiction.org/forum/viewtopic.php?f=38&t=13717&sid=e1fe6aa4ebb6fda6f2a502a3c26d495d
-* HOMEPAGE http://mud.prologmoo.com/
+* HOMEPAGE http://www.prologmoo.com/
+* LIVECODING livecoding.tv/logicmoo/
