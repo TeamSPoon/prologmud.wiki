@@ -9,3 +9,6 @@
 * MESSAGE BOARD THREAD - http://www.intfiction.org/forum/viewtopic.php?f=38&t=13717&sid=e1fe6aa4ebb6fda6f2a502a3c26d495d
 * HOMEPAGE http://www.prologmoo.com/
 * LIVECODING http://livecoding.tv/logicmoo/
+
+
+* LOGICMOO https://github.com/TeamSPoon/logicmoo_workspace/wiki
