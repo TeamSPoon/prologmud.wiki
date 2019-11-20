@@ -56,6 +56,103 @@ rformedBy(?ACTION1, ?Speaker), #$perceivedThings(?ACTION1, ?TargetAgent)), true)
 ))
 
 
+
+
+e2c("I see two books on a shelf").
+
+[[txt, 'I'], [tag, staart, ppss, prp, 'ExpletivePronoun', 'IndefinitePronoun', 'Number-SP', 'ObjectPronoun', 'PossessivePronoun', 'PossessivePronoun-Post', 'Pronoun', 'Pronoun-SubjectOrObject', 'ReciprocalPronoun', 'ReflexivePronoun', 'SubjectPronoun', 'WHPronoun']]
+[[txt, see], [tag, z, vb]]
+[[txt, two], [tag, z, cd, 'CountNoun', 'Determiner', 'Determiner-Central', 'Determiner-ClassA', 'Determiner-ClassB', 'Determiner-ClassC', 'ExpletivePronoun', 'IndefinitePronoun', 'Number-SP', 'ObjectPronoun', 'PossessivePronoun', 'PossessivePronoun-Post', 'Postdeterminer', 'Pronoun', 'Pronoun-SubjectOrObject', 'ReciprocalPronoun', 'ReflexivePronoun', 'SubjectPronoun', 'WHDeterminer', 'WHPronoun']]
+[[txt, books], [tag, z, nns, 'CountNoun', 'ProperCountNoun', 'ProperNoun']]
+[[txt, on], [tag, z, in, 'Adverb', 'Preposition', 'Preposition-Directional-Telic', 'Preposition-Locative', 'VerbParticle', 'WHAdverb']]
+[[txt, a], [tag, z, dt, at, 'Determiner', 'Determiner-Central', 'Determiner-ClassA', 'Determiner-ClassB', 'Determiner-ClassC', 'Determiner-Indefinite', 'Postdeterminer', 'WHDeterminer', 'CountNoun', 'MassNoun', 'MassNoun-Generic']]
+[[txt, shelf], [tag, laast, nn, 'CountNoun']]
+
+seg([p('ADVP_non_cyclic', 1, 1), p('VP_non_cyclic', 2, 2), p('QP', 3, 4), p('PP_non_cyclic', 5, 5), p('QP', 6, 7)])
+
+(thereExists ?SPEAKER
+  (and
+    (isa ?SPEAKER Person )
+    (and
+      (isa ?SEE2 Event )
+      (thereExistExactly 2 ?TWO2
+        (and
+          (and
+            (isa ?TWO2 BookCopy )
+            (isa ?TWO2 Thing ) )
+          (and
+            (or
+              (awareOf ?SPEAKER ?TWO2 )
+              (and
+                (isa ?SEE2 VisualPerception )
+                (performedBy ?SEE2 ?SPEAKER )
+                (perceivedThings ?SEE2 ?TWO2 ) ) )
+            (thereExists ?SHELF5
+              (and
+                (isa ?SHELF5 ShelfInABuilding )
+                (on-UnderspecifiedSurface ?TWO2 ?SHELF5 ) ) ) ) ) ) ) ) )
+
+e2c("I see two books sitting on a shelf").
+
+[[txt, 'I'], [tag, staart, ppss, prp, 'ExpletivePronoun', 'IndefinitePronoun', 'Number-SP', 'ObjectPronoun', 'PossessivePronoun', 'PossessivePronoun-Post', 'Pronoun', 'Pronoun-SubjectOrObject', 'ReciprocalPronoun', 'ReflexivePronoun', 'SubjectPronoun', 'WHPronoun']]
+[[txt, see], [tag, z, vb]]
+[[txt, two], [tag, z, cd, 'CountNoun', 'Determiner', 'Determiner-Central', 'Determiner-ClassA', 'Determiner-ClassB', 'Determiner-ClassC', 'ExpletivePronoun', 'IndefinitePronoun', 'Number-SP', 'ObjectPronoun', 'PossessivePronoun', 'PossessivePronoun-Post', 'Postdeterminer', 'Pronoun', 'Pronoun-SubjectOrObject', 'ReciprocalPronoun', 'ReflexivePronoun', 'SubjectPronoun', 'WHDeterminer', 'WHPronoun']]
+[[txt, books], [tag, z, nns, 'CountNoun', 'ProperCountNoun', 'ProperNoun']]
+[[txt, sitting], [tag, z, vbg, 'GerundiveCountNoun', 'GerundiveNoun', 'MassNoun-Generic', 'Adjective']]
+[[txt, on], [tag, z, in, 'Adverb', 'Preposition', 'Preposition-Directional-Telic', 'Preposition-Locative', 'VerbParticle', 'WHAdverb']]
+[[txt, a], [tag, z, dt, at, 'Determiner', 'Determiner-Central', 'Determiner-ClassA', 'Determiner-ClassB', 'Determiner-ClassC', 'Determiner-Indefinite', 'Postdeterminer', 'WHDeterminer', 'CountNoun', 'MassNoun', 'MassNoun-Generic']]
+[[txt, shelf], [tag, laast, nn, 'CountNoun']]
+
+seg([p('ADVP_non_cyclic', 1, 1), p('VP_non_cyclic', 2, 2), p('QP', 3, 4), p('VP_non_cyclic', 5, 5), p('PP_non_cyclic', 6, 6), p('QP', 7, 8)])
+
+(thereExists ?SPEAKER
+  (and
+    (isa ?SPEAKER Person )
+    (and
+      (isa ?SEE3 Event )
+      (thereExistExactly 2 ?TWO4
+        (and
+          (and
+            (isa ?TWO4 BookCopy )
+            (isa ?TWO4 SittingDown ) )
+          (and
+            (or
+              (awareOf ?SPEAKER ?TWO4 )
+              (and
+                (isa ?SEE3 VisualPerception )
+                (performedBy ?SEE3 ?SPEAKER )
+                (perceivedThings ?SEE3 ?TWO4 ) ) )
+            (thereExists ?SHELF11
+              (and
+                (isa ?SHELF11 ShelfInABuilding )
+                (on-UnderspecifiedSurface ?TWO4 ?SHELF11 ) ) ) ) ) ) ) ) )
+
+e2c("I can see you").
+
+[[txt, 'I'], [tag, staart, ppss, prp, 'ExpletivePronoun', 'IndefinitePronoun', 'Number-SP', 'ObjectPronoun', 'PossessivePronoun', 'PossessivePronoun-Post', 'Pronoun', 'Pronoun-SubjectOrObject', 'ReciprocalPronoun', 'ReflexivePronoun', 'SubjectPronoun', 'WHPronoun']]
+[[txt, can], [tag, z, md, 'Modal', 'CountNoun']]
+[[txt, see], [tag, z, vb]]
+[[txt, you], [tag, laast, ppss, ppo, prp, 'Determiner', 'Determiner-Central', 'Determiner-ClassA', 'Determiner-ClassB', 'Determiner-ClassC', 'ExpletivePronoun', 'IndefinitePronoun', 'Number-SP', 'ObjectPronoun', 'PossessivePronoun', 'PossessivePronoun-Post', 'Postdeterminer', 'Pronoun', 'Pronoun-SubjectOrObject', 'ReciprocalPronoun', 'ReflexivePronoun', 'SubjectPronoun', 'WHDeterminer', 'WHPronoun']]
+
+seg([p('ADVP_non_cyclic', 1, 1), p('VP_non_cyclic', 2, 2), p('VP_non_cyclic', 3, 3), p('ADVP_non_cyclic', 4, 4)])
+
+(thereExists ?SPEAKER
+  (and
+    (isa ?SPEAKER Person )
+    (and
+      (behavourCapable ?SPEAKER ?SEE4 )
+      (and
+        (isa ?SEE4 Event )
+        (thereExists ?TARGETAGENT
+          (and
+            (isa ?TARGETAGENT Person )
+            (or
+              (awareOf ?SPEAKER ?TARGETAGENT )
+              (and
+                (isa ?SEE4 VisualPerception )
+                (performedBy ?SEE4 ?SPEAKER )
+                (perceivedThings ?SEE4 ?TARGETAGENT ) ) ) ) ) ) ) ) )
+
 e2c("George fell last year").
 
 [[txt, 'George'], [tag, staart, nnp, np]]
@@ -156,101 +253,6 @@ e2c("I sawed the wood").
             (isa ?SAWED1 SawingSomething ) 
             (objectOfStateChange ?SAWED1 ?WOOD11 ) 
             (doneBy ?SAWED1 ?SPEAKER ) ) ) ) ) ) )
-
-e2c("I see two books on a shelf").
-
-[[txt, 'I'], [tag, staart, ppss, prp, 'ExpletivePronoun', 'IndefinitePronoun', 'Number-SP', 'ObjectPronoun', 'PossessivePronoun', 'PossessivePronoun-Post', 'Pronoun', 'Pronoun-SubjectOrObject', 'ReciprocalPronoun', 'ReflexivePronoun', 'SubjectPronoun', 'WHPronoun']]
-[[txt, see], [tag, z, vb]]
-[[txt, two], [tag, z, cd, 'CountNoun', 'Determiner', 'Determiner-Central', 'Determiner-ClassA', 'Determiner-ClassB', 'Determiner-ClassC', 'ExpletivePronoun', 'IndefinitePronoun', 'Number-SP', 'ObjectPronoun', 'PossessivePronoun', 'PossessivePronoun-Post', 'Postdeterminer', 'Pronoun', 'Pronoun-SubjectOrObject', 'ReciprocalPronoun', 'ReflexivePronoun', 'SubjectPronoun', 'WHDeterminer', 'WHPronoun']]
-[[txt, books], [tag, z, nns, 'CountNoun', 'ProperCountNoun', 'ProperNoun']]
-[[txt, on], [tag, z, in, 'Adverb', 'Preposition', 'Preposition-Directional-Telic', 'Preposition-Locative', 'VerbParticle', 'WHAdverb']]
-[[txt, a], [tag, z, dt, at, 'Determiner', 'Determiner-Central', 'Determiner-ClassA', 'Determiner-ClassB', 'Determiner-ClassC', 'Determiner-Indefinite', 'Postdeterminer', 'WHDeterminer', 'CountNoun', 'MassNoun', 'MassNoun-Generic']]
-[[txt, shelf], [tag, laast, nn, 'CountNoun']]
-
-seg([p('ADVP_non_cyclic', 1, 1), p('VP_non_cyclic', 2, 2), p('QP', 3, 4), p('PP_non_cyclic', 5, 5), p('QP', 6, 7)])
-
-(thereExists ?SPEAKER 
-  (and 
-    (isa ?SPEAKER Person ) 
-    (and 
-      (isa ?SEE2 Event ) 
-      (thereExistExactly 2 ?TWO2 
-        (and 
-          (and 
-            (isa ?TWO2 BookCopy ) 
-            (isa ?TWO2 Thing ) ) 
-          (and 
-            (or 
-              (awareOf ?SPEAKER ?TWO2 ) 
-              (and 
-                (isa ?SEE2 VisualPerception ) 
-                (performedBy ?SEE2 ?SPEAKER ) 
-                (perceivedThings ?SEE2 ?TWO2 ) ) ) 
-            (thereExists ?SHELF5 
-              (and 
-                (isa ?SHELF5 ShelfInABuilding ) 
-                (on-UnderspecifiedSurface ?TWO2 ?SHELF5 ) ) ) ) ) ) ) ) )
-
-e2c("I see two books sitting on a shelf").
-
-[[txt, 'I'], [tag, staart, ppss, prp, 'ExpletivePronoun', 'IndefinitePronoun', 'Number-SP', 'ObjectPronoun', 'PossessivePronoun', 'PossessivePronoun-Post', 'Pronoun', 'Pronoun-SubjectOrObject', 'ReciprocalPronoun', 'ReflexivePronoun', 'SubjectPronoun', 'WHPronoun']]
-[[txt, see], [tag, z, vb]]
-[[txt, two], [tag, z, cd, 'CountNoun', 'Determiner', 'Determiner-Central', 'Determiner-ClassA', 'Determiner-ClassB', 'Determiner-ClassC', 'ExpletivePronoun', 'IndefinitePronoun', 'Number-SP', 'ObjectPronoun', 'PossessivePronoun', 'PossessivePronoun-Post', 'Postdeterminer', 'Pronoun', 'Pronoun-SubjectOrObject', 'ReciprocalPronoun', 'ReflexivePronoun', 'SubjectPronoun', 'WHDeterminer', 'WHPronoun']]
-[[txt, books], [tag, z, nns, 'CountNoun', 'ProperCountNoun', 'ProperNoun']]
-[[txt, sitting], [tag, z, vbg, 'GerundiveCountNoun', 'GerundiveNoun', 'MassNoun-Generic', 'Adjective']]
-[[txt, on], [tag, z, in, 'Adverb', 'Preposition', 'Preposition-Directional-Telic', 'Preposition-Locative', 'VerbParticle', 'WHAdverb']]
-[[txt, a], [tag, z, dt, at, 'Determiner', 'Determiner-Central', 'Determiner-ClassA', 'Determiner-ClassB', 'Determiner-ClassC', 'Determiner-Indefinite', 'Postdeterminer', 'WHDeterminer', 'CountNoun', 'MassNoun', 'MassNoun-Generic']]
-[[txt, shelf], [tag, laast, nn, 'CountNoun']]
-
-seg([p('ADVP_non_cyclic', 1, 1), p('VP_non_cyclic', 2, 2), p('QP', 3, 4), p('VP_non_cyclic', 5, 5), p('PP_non_cyclic', 6, 6), p('QP', 7, 8)])
-
-(thereExists ?SPEAKER 
-  (and 
-    (isa ?SPEAKER Person ) 
-    (and 
-      (isa ?SEE3 Event ) 
-      (thereExistExactly 2 ?TWO4 
-        (and 
-          (and 
-            (isa ?TWO4 BookCopy ) 
-            (isa ?TWO4 SittingDown ) ) 
-          (and 
-            (or 
-              (awareOf ?SPEAKER ?TWO4 ) 
-              (and 
-                (isa ?SEE3 VisualPerception ) 
-                (performedBy ?SEE3 ?SPEAKER ) 
-                (perceivedThings ?SEE3 ?TWO4 ) ) ) 
-            (thereExists ?SHELF11 
-              (and 
-                (isa ?SHELF11 ShelfInABuilding ) 
-                (on-UnderspecifiedSurface ?TWO4 ?SHELF11 ) ) ) ) ) ) ) ) )
-
-e2c("I can see you").
-
-[[txt, 'I'], [tag, staart, ppss, prp, 'ExpletivePronoun', 'IndefinitePronoun', 'Number-SP', 'ObjectPronoun', 'PossessivePronoun', 'PossessivePronoun-Post', 'Pronoun', 'Pronoun-SubjectOrObject', 'ReciprocalPronoun', 'ReflexivePronoun', 'SubjectPronoun', 'WHPronoun']]
-[[txt, can], [tag, z, md, 'Modal', 'CountNoun']]
-[[txt, see], [tag, z, vb]]
-[[txt, you], [tag, laast, ppss, ppo, prp, 'Determiner', 'Determiner-Central', 'Determiner-ClassA', 'Determiner-ClassB', 'Determiner-ClassC', 'ExpletivePronoun', 'IndefinitePronoun', 'Number-SP', 'ObjectPronoun', 'PossessivePronoun', 'PossessivePronoun-Post', 'Postdeterminer', 'Pronoun', 'Pronoun-SubjectOrObject', 'ReciprocalPronoun', 'ReflexivePronoun', 'SubjectPronoun', 'WHDeterminer', 'WHPronoun']]
-
-seg([p('ADVP_non_cyclic', 1, 1), p('VP_non_cyclic', 2, 2), p('VP_non_cyclic', 3, 3), p('ADVP_non_cyclic', 4, 4)])
-
-(thereExists ?SPEAKER 
-  (and 
-    (isa ?SPEAKER Person ) 
-    (and 
-      (behavourCapable ?SPEAKER ?SEE4 ) 
-      (and 
-        (isa ?SEE4 Event ) 
-        (thereExists ?TARGETAGENT 
-          (and 
-            (isa ?TARGETAGENT Person ) 
-            (or 
-              (awareOf ?SPEAKER ?TARGETAGENT ) 
-              (and 
-                (isa ?SEE4 VisualPerception ) 
-                (performedBy ?SEE4 ?SPEAKER ) 
-                (perceivedThings ?SEE4 ?TARGETAGENT ) ) ) ) ) ) ) ) )
 
 e2c("Fido is a dog").
 
